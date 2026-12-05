@@ -1,8 +1,0 @@
-apiVersion: idp/v1
-kind: Component
-name: e2e-r47520444780-app
-description: End-to-end harness repository, updated
-owner: group:e2e-r47520444780-team
-environments: [dev]
-aws:
-  registry: true
